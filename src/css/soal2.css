@@ -1,0 +1,29 @@
+@import url("./style.css");
+
+input {
+	background-color: rgb(175, 175, 175);
+}
+
+#header {
+	display: flex;
+	justify-content: center;
+}
+
+#main-form {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.input-field {
+	color: var(--color-text);
+	padding: 0.2rem 0.5rem 0.2rem 0.5rem;
+	border: 0;
+	border-radius: 1rem;
+}
+
+#input-fields {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}

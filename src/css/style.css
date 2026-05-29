@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+
+@layer theme {
+	:root {
+		--color-bg: rgba(128, 128, 128, 1);
+		--color-box-overlay: rgba(0, 0, 0, 0.5);
+		--color-button: rgba(200, 200, 200, 1);
+		--color-text: rgba(255, 255, 255, 1);
+		--color-shadow: rgba(0, 0, 0, 0.5);
+	}
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	background-color: var(--color-bg);
+	font-family: "JetBrains Mono", monospace;
+	color: var(--color-text);
+	padding: 5rem;
+}
+
+a {
+	text-decoration: none;
+}
+
+.redirect-button {
+	width: 50%;
+	min-width: 10rem;
+	font-family: "JetBrains Mono", monospace;
+	background-color: var(--color-button);
+	color: var(--color-text);
+	border: 0;
+	padding: 1rem 2rem 1rem 2rem;
+	border-radius: 2rem;
+}
+
+.redirect-button:hover {
+	filter: brightness(1.1);
+	transform: translateY(-0.5rem);
+	transition: all 100ms ease;
+	box-shadow: 0 0.5rem 10px var(--color-shadow);
+}
+
+.redirect-button:active {
+	filter: brightness(0.9);
+}

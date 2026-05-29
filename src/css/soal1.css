@@ -1,0 +1,46 @@
+@import url(./style.css);
+
+header {
+	display: flex;
+	justify-content: center;
+}
+
+section {
+	padding: 2rem;
+	background: var(--color-box-overlay);
+	border: 1px;
+	border-radius: 2rem;
+}
+
+#user-profile {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+#user-profile h2 {
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	border-color: white;
+	border-bottom: 2px;
+}
+
+#user-profile ul {
+	list-style-type: none;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+#data-dump code {
+	display: block;
+	background-color: rgb(100, 100, 100);
+	padding: 1rem;
+}
+
+#footer {
+	display: flex;
+	justify-content: center;
+	padding: 1rem;
+}
