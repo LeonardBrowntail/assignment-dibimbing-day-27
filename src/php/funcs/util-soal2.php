@@ -1,4 +1,4 @@
-<?
+<?php
   namespace assignmentUtils;
 
   function validasiSkor($skor, string &$alasan = '') : bool {

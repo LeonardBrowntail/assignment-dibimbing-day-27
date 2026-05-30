@@ -1,4 +1,4 @@
-<?
+<?php
   namespace assignmentUtils;
 
   function tampilkanProfil(string $nama, int $usia, int $saldo, string $status, array $hobi) : void {
