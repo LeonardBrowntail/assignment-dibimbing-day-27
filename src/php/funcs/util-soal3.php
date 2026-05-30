@@ -29,7 +29,7 @@
     return true;
   }
 
-  function hitungTotalBelanja(array $daftarBelanja, bool $isMember) {
+  function hitungTotalBelanja(array $daftarBelanja, bool $isMember = false) {
     // initiate
     $arrayAkhir = [
       "grandTotal" => 0.0,
