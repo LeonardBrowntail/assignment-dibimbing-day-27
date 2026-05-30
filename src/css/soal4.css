@@ -1,0 +1,23 @@
+@import url("./style.css");
+
+#header {
+	display: flex;
+	justify-content: center;
+}
+
+section {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	padding: 1rem;
+	background-color: var(--color-box-overlay);
+	border-radius: 1rem;
+}
+
+ul {
+	list-style: none;
+}
+
+h2 {
+	border-bottom: 1px solid;
+}
