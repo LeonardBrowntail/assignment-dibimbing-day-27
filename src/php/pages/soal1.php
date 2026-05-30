@@ -42,8 +42,8 @@
       ?>
     </code>
   </section>
-  <footer id="footer">
+  <div id="return-button">
     <a href="/index.php"><span class="redirect-button">RETURN</span></a>
-  </footer>
+</div>
 </body>
 </html>
