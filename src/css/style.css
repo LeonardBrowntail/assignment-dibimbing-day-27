@@ -37,7 +37,7 @@ a {
 	background-color: var(--color-button);
 	color: var(--color-text);
 	border: 0;
-	padding: 1rem 2rem 1rem 2rem;
+	padding: 0.5rem 2rem 0.5rem 2rem;
 	border-radius: 2rem;
 }
 
@@ -50,4 +50,9 @@ a {
 
 .redirect-button:active {
 	filter: brightness(0.9);
+}
+
+#return-button {
+	display: flex;
+	justify-content: center;
 }
