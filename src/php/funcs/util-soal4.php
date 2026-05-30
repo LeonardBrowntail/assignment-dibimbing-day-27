@@ -2,7 +2,39 @@
   namespace assignmentUtils;
 
   function isDataSiswaValid(array $dataSiswa, string &$error = "") : bool {
-    return true; // TODO: implement true validation
+    if (!isset($dataSiswa)) {
+      $error = "Data siswa belum terdefinisi";
+      return false;
+    }
+    if (!is_array($dataSiswa)) {
+      $error = "Data siswa bukan array";
+      return false;
+    }
+    if (count($dataSiswa) == 0) {
+      $error = "Data siswa kosong";
+      return false;
+    }
+    $keyTypes = [
+      "nama" => "string",
+      "jurusan" => "string",
+      "nilai" => "array"
+    ];
+    $idSiswa = 0;
+    foreach ($dataSiswa as $siswa) {
+      foreach ($keyTypes as $key => $type) {
+        if (!key_exists($key, $siswa)) {
+          $error = "Data siswa [$idSiswa] tidak memiliki key '$key'";
+          return false;
+        }
+        $keyType = gettype($siswa[$key]);
+        if ($keyType != $type) {
+          $error = "Key '$key' pada data siswa [$idSiswa] bertipe salah -> diminta '$type', didapat '$keyType'";
+          return false;
+        }
+      }
+      $idSiswa++;
+    }
+    return true;
   }
   
   function statusSiswa(float $avg) : string {
@@ -29,6 +61,12 @@
     $idSiswa = 0;
     foreach ($dataSiswa as $siswa) {
       $arrayNilai = $siswa['nilai'];
+      if (count($arrayNilai) == 0) {
+        $siswa['rataRata'] = 0.0;
+        $siswa['status'] = statusSiswa(0.0);
+        array_push($return['gagal'], $siswa);
+        continue;
+      }
       $sum = array_reduce($arrayNilai, function($carry, $item) {
         $carry += $item;
         return $carry;
@@ -39,9 +77,9 @@
       $siswa['status'] = $status;
 
       if ($status != "Remedial") {
-        array_push($return['lulus']);
+        array_push($return['lulus'], $siswa);
       } else {
-        array_push($return['gagal']);
+        array_push($return['gagal'], $siswa);
       }
     }
 
