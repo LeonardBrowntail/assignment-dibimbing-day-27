@@ -15,15 +15,22 @@ input {
 	gap: 0.5rem;
 }
 
-.input-field {
+.input-field,
+#input-fields {
 	color: var(--color-text);
 	padding: 0.2rem 0.5rem 0.2rem 0.5rem;
 	border: 0;
 	border-radius: 1rem;
+	appearance: textfield;
 }
 
 #input-fields {
 	display: flex;
 	flex-direction: column;
 	gap: 0.5rem;
+}
+
+#grade-score-button {
+	min-width: 10rem;
+	width: 10%;
 }

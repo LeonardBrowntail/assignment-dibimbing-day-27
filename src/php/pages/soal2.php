@@ -1,5 +1,5 @@
 <?php 
-  include "../util.php";
+  include "../utilities.php";
   $scoreCount = $_POST['scoreCount'] ?? 0;
   $scoreArray = [];
   if ($scoreCount > 0) {
@@ -45,7 +45,7 @@
                   echo "<input type=\"number\" name=\"score$i\" id=\"score$i\" class=\"input-field\" value=\"" . $scoreArray[$i-1] . "\">";
                   echo "</div>";
                 }
-                echo "<input type=\"submit\" class=\"input-field\" value=\"Grade scores\">";
+                echo "<input type=\"submit\" class=\"input-field\" id=\"grade-score-button\" value=\"Grade scores\">";
               }
             }
           ?>
@@ -62,5 +62,8 @@
         }
       ?>
     </section>
+    <div id="return-button">
+      <a href="/index.php"><span class="redirect-button">RETURN</span></a>
+    </div>
   </body>
 </html>
